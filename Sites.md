@@ -24,13 +24,25 @@
 [CodePen](https://codepen.io)\
 [CodeSandBox](https://codesandbox.io)\
 [JS Bin](https://jsbin.com)\
+[dabblet 测试 HTML / CSS](https://dabblet.com/)
 
 ## design
+[iconfont](https://www.iconfont.cn/)\
+[iconpark](https://iconpark.oceanengine.com/official)\
 [ICONSVG - 在线自定义设计SVG图标素材](https://iconsvg.xyz)\
 [OpenMoji - 免费表情符号库](https://www.openmoji.org)\
 [Share Icon - 免费矢量素材图库](https://www.shareicon.net)\
 [Feathericons - 极简 ICON 图标集](https://feathericons.com)\
-[HTML5 + CSS 3 免费模版](https://html5up.net/)
+[HTML5 + CSS 3 免费模版](https://html5up.net/)\
+[fontawesome](https://fontawesome.com/v6.0/icons)\
+[iconmonstr](https://iconmonstr.com/)\
+[iconfinder](https://www.iconfinder.com/)\
+[fontello](https://fontello.com/)\
+[undraw 插画](https://undraw.co/illustrations)\
+[color-hex](https://www.color-hex.com/)\
 
 ## tool
 [tableconvert  - 在线表格编辑器](https://tableconvert.com)
+[diffchecker 文本对比](https://www.diffchecker.com/)
+
+## vscode plugin
