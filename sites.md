@@ -1,5 +1,5 @@
 ## css
-[CSS Battle - 在线比拼 CSS](https://cssbattle.dev)/
+[CSS Battle - 在线比拼 CSS](https://cssbattle.dev)\
 [Learn CSS layout - 学习 CSS 布局](http://learnlayout.com)
 [Flexbox Froggy - 学习 Flex 布局的小游戏](http://flexboxfroggy.com)
 [EnjoyCSS-在线CSS代码可视化工具](https://enjoycss.com)
