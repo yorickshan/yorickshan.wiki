@@ -4,8 +4,12 @@
 [Flexbox Froggy - 学习 Flex 布局的小游戏](http://flexboxfroggy.com)\
 [EnjoyCSS-在线CSS代码可视化工具](https://enjoycss.com)\
 [CSS-Tricks - CSS 技巧](https://css-tricks.com)\
+[cssreference](https://cssreference.io/)\
 [Neumorphism-实现新拟态效果](https://neumorphism.io)\
-[uiGradients - 分享渐变色](https://uigradients.com)
+[uiGradients - 分享渐变色](https://uigradients.com)\
+[encycolorpedia](https://encycolorpedia.com/)\
+[color-hex](https://www.color-hex.com/)\
+[颜色值转换](https://www.sioe.cn/yingyong/yanse-rgb-16/)
 
 ## js
 [JavaScript 秘密花园](https://bonsaiden.github.io/JavaScript-Garden/zh/)\
@@ -39,7 +43,7 @@
 [iconfinder](https://www.iconfinder.com/)\
 [fontello](https://fontello.com/)\
 [undraw 插画](https://undraw.co/illustrations)\
-[color-hex](https://www.color-hex.com/)\
+[dribbble](https://dribbble.com/)
 
 ## tool
 [tableconvert  - 在线表格编辑器](https://tableconvert.com)
