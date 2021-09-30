@@ -21,6 +21,7 @@
 
 ## community & blog
 [Stack Overflow - 编程人员问答网](https://stackoverflow.com)\
+[segmentfault](https://segmentfault.com/)
 [掘金 - 高质量技术社区](https://juejin.im)\
 [Codrops - 网页设计开发博客](https://tympanus.net)
 
@@ -48,5 +49,3 @@
 ## tool
 [tableconvert  - 在线表格编辑器](https://tableconvert.com)
 [diffchecker 文本对比](https://www.diffchecker.com/)
-
-## vscode plugin
