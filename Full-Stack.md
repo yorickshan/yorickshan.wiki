@@ -6,6 +6,8 @@
 
 ## database
 - mysql
+- MongoDB
 - PostgreSQL
+- redis
 
 ## vscode plugin
