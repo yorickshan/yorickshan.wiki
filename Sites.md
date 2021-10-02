@@ -33,7 +33,7 @@
 
 ## design
 [iconfont](https://www.iconfont.cn/)\
-[fluentui-system-icons​​](github.com/microsoft/fluentui-system-icons ​​​​)
+[fluentui-system-icons​​](github.com/microsoft/fluentui-system-icons)\
 [iconpark](https://iconpark.oceanengine.com/official)\
 [ICONSVG - 在线自定义设计SVG图标素材](https://iconsvg.xyz)\
 [OpenMoji - 免费表情符号库](https://www.openmoji.org)\
